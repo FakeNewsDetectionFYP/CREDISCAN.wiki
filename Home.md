@@ -8,11 +8,9 @@
   <b>CrediScan</b> is an AI-powered fake news detection tool designed to deliver real-time analysis of news articles directly within the user’s browser. By harnessing the power of agentic AI, CrediScan autonomously evaluates news content as it is accessed, offering seamless, automated detection without any manual input. Unlike conventional tools, it employs a continuously updating Large Language Model (LLM) to stay current with new information, reducing reliance on user feedback. With a user-friendly interface, CrediScan not only provides true or false classifications but also offers comprehensive explanations to clarify why certain content is deemed misleading, ensuring transparency and understanding for users.
 </p>
 
-<h3 align="center">📆 2024.09.01 ~ 2025.04.30</h3>
-
 ---
 
-<h2 align="center"><b>🙋 Team 🙋</b></h3>
+<h2 align="center"><b>🙋 Team 🙋 </b></h3>
 <table align="center">
   <tbody>
     <tr>
