@@ -14,7 +14,7 @@
 <table align="center">
   <tbody>
     <tr>
-      <td align="center"><a href="https://github.com/celinaym/"><img src="https://avatars.githubusercontent.com/u/113876596?v=4?s=100" width="100px;" alt="celinaym"/><br /><sub><b>JEONG, Yeongmin</b></sub></a><br /><a href="https://github.com/celinaym/FakeNewsDetectionFYP/commits?author=celinaym" title="Code">💻 Commits</a></td>
+      <td align="center"><a href="https://github.com/celinaym/"><img src="https://avatars.githubusercontent.com/u/113876596?v=4?s=100" width="100px;" alt="celinaym"/><br /><sub><b>JEONG, Yeongmin</b></sub></a><br /><a href="https://github.com/search?q=org:https://github.com/FakeNewsDetectionFYP+author:celinaym&type=commits" title="Code">💻 Commits</a></td>
       <td align="center"><a href="https://github.com/8bitnyan/"><img src="https://avatars.githubusercontent.com/u/64132679?v=4" width="100px;" alt="8bitnyan"/><br /><sub><b>PARK, Youkwang</b></sub></a><br /><a href="https://github.com/8bitnyan/Comp3111F23G41/commits?author=8bitnyan" title="Code">💻 Commits</a></td>
       <td align="center"><a href="https://github.com/seoyoungk0909/"><img src="https://avatars.githubusercontent.com/u/115206860?v=4" width="100px;" alt="seoyoungk0909"/><br /><sub><b>KIM, Seoyoung</b></sub></a><br /><a href="https://github.com/seoyoungk0909/Comp3111F23G41/commits?author=seoyoungk0909" title="Code">💻 Commits</a></td>
       <td align="center"><a href="https://github.com/wooyoungkang123/"><img src="https://avatars.githubusercontent.com/u/116944557?v=4" width="100px;" alt="wooyoungkang123"/><br /><sub><b>KANG, Wooyoung</b></sub></a><br /><a href="https://github.com/seoyoungk0909/Comp3111F23G41/commits?author=wooyoungkang123" title="Code">💻 Commits</a></td>
