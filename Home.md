@@ -1,8 +1,9 @@
 <h1 align="center">
-  <img src="https://github.com/FakeNewsDetectionFYP/CREDISCAN/blob/main/CrediScanLogo.jpg?raw=true" alt="CrediScan Logo" width="50px" style="vertical-align: middle; margin-right: 20px; margin-bottom: -15px">
+  <img src="https://github.com/FakeNewsDetectionFYP/CREDISCAN/blob/main/CrediScanLogo.jpg" alt="CrediScan Logo" width="80px">
+  <br>
   <b>CREDISCAN</b>
 </h1>
-<h2 align="center"><b>AI-Powered Fake News Detection Tool</b></h2>
+<h2 align="center">AI-Powered Fake News Detection Tool</h2>
 
 <h3 align="center">📆 2024.09.01 ~ 2025.04.30</h3>
 
