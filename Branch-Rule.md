@@ -1,6 +1,6 @@
 ## Github Flow
 
--GitHub Flow is a lightweight, branch-based workflow that supports teams and projects where deployments are made regularly
+GitHub Flow is a lightweight, branch-based workflow that supports teams and projects where deployments are made regularly
 > 1. _**Create a branch**_ : From the main (previously "master") branch, create a new branch for your new feature or bugfix. Ensure your branch naming adheres to the _**'feature/name/function'**_ convention.
 
 > 2. _**Add commits**_ : When making changes, commit them to your feature branch. Use meaningful commit messages and, to link the commit with a specific issue, include the issue number prefixed with _**'#'**_ in your commit message. For example: "Fixed the login timeout issue #123".
