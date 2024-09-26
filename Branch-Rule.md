@@ -1,6 +1,8 @@
 ## Github Flow
 
+<div align="center">
 <img src="https://github.com/FakeNewsDetectionFYP/CREDISCAN/blob/main/Gitflow.png?raw=true" alt="Git Flow Diagram" width="80%" height="500px">
+</div>
 
 > 1.  _**Master Branch**_
 > * The only long-living branch that is always in a release-ready and production-ready state. All releases are tagged and merged into the master branch once they are ready to go live.
