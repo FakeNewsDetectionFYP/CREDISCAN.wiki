@@ -35,7 +35,7 @@
 ### 3. Project Structure
 - The team agreed on the following structure for the project:
 1. Fake News Detection Model
-1.1.  Cross-referencing
+1.1. Cross-referencing
 2. Reliability Model
 2.1. Credibility Model
 2.1.1. Source Reputation
