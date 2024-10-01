@@ -4,7 +4,7 @@
 
 **Time:** 19:00 - 21:00 
 
-**Location:** Library LC
+**Location:** Library LC-11
 
 **Attendees:**  
 - JEONG, Yeongmin
@@ -16,7 +16,8 @@
 
 ## Objectives
 
-1. Discuss ...
+1. Discuss the progress and next steps for the project.
+2. Finalize the task assignments and project structure.
 
 ---
 
