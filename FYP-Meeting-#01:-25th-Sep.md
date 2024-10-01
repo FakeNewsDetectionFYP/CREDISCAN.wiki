@@ -9,7 +9,7 @@
 **Attendees:**  
 - JEONG, Yeongmin
 - KANG, Wooyoung
-- KIM, Seoyeong
+- KIM, Seoyoung
 - PARK, Youkwang
 
 ---
