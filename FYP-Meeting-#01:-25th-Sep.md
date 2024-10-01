@@ -23,29 +23,44 @@
 
 ## Agenda Items
 
-### 1. Item1
+### 1. Report on Progress
 
-- Write in detail if applicable
+- The team outlined upcoming tasks, divided work into weekly subtasks, and agreed on holding weekly progress meetings.
 
-### 2. Item2
+### 2. Task Assignments
+- Yeongmin: GitHub repository design.
+- Youkwang: Development of the web crawler.
+- Seoyoung, Wooyoung, Yeongmin: Unsupervised sentiment analysis model development, followed by supervised model for comparison.
 
-- Write in detail if applicable
+### 3. Project Structure
+- The team agreed on the following structure for the project:
+1. Fake News Detection Model
+1.1.  Cross-referencing
+2. Reliability Model
+2.1. Credibility Model
+2.1.1. Source Reputation
+2.1.2. Title and Content Correspondence
+2.1.3. Misleading Titles
+2.2. Article Structure Analysis
+2.2.1. Sentiment Analysis Model
 
 ---
 
 ## Discussion Points
 
-1. Point1...
-
-2. Point2...
-   - ...
+### 1. Model Features:
+- Discussion on feature allocation to different models (e.g., source reputation, title-content correspondence, misleading articles).
+### 2. Sentiment Analysis Approaches:
+- Debate between using supervised and unsupervised methods for sentiment analysis.
+### 3. Web Crawler Scope:
+- Decided on the number of new sources the web crawler will target for analysis.
 
 ---
 
 ## Action Items
 
-- [x] Completed Task1...
-- [x] Completed Task2...
+- [x] Task division among team members.
+- [x] Agreement on project structure and development focus.
 
 ---
 
@@ -55,6 +70,6 @@
 **Time:** 16:30 - 17:30
 
 **Proposed Agenda:**  
-1. YooKwang makes crawler...
-2. Supervised, Unsupervised...
+1. YooKwang updates on web crawler development progress.
+2. Discussion on supervised vs. unsupervised sentiment analysis for final model development.
 
