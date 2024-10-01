@@ -74,10 +74,10 @@
 
 ## Action Items
 
-- [x] Completed the initial research of unsupervised learning of sentiment analysis model.
-- [x] Established GitHub rules and design.
-- [x] Developed web crawler and database for 3 news publisher websites.  
-- [ ] Complete developing one model each for the unsupervised sentiment analysis model by Wooyoung, Seoyeong, and Yeongmin.
+- [x] Initial research unsupervised learning of sentiment analysis model.
+- [x] Establish GitHub rules and design.
+- [x] Develop web crawler and database for 3 news publisher websites.  
+- [ ] Complete developing an unsupervised sentiment analysis model, one each from Wooyoung, Seoyoung, and Yeongmin.
 
 ---
 
