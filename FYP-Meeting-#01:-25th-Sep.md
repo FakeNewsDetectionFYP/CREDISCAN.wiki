@@ -62,7 +62,7 @@
 
 - [x] Task division among team members.
 - [x] Agreement on project structure and development focus.
-- [] Unsupervised Sentiment Analysis 
+- [x] Unsupervised Sentiment Analysis 
 - [x] Crawler
 
 ---
